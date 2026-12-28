@@ -1079,3 +1079,15 @@ a[href^="tel:"], .tel-nowrap { white-space: nowrap; }
 }
 .pd-item.is-next { border-color: var(--gold); background: rgba(201, 162, 75, 0.10); }
 .pd-date .next-badge { margin-left: 0.6rem; position: relative; top: -0.15em; }
+
+
+/* ---- 28 Dec 2026: lining numerals in every serif heading / display element ---- */
+/* Cormorant Garamond defaults to oldstyle figures (3, 4, 5, 7, 9 drop below the
+   baseline and look like a different font). Force full-height lining figures. */
+h1, h2, h3, h4, h5, h6,
+.brand-name, .foot-brand-name,
+.hero .sign, .plate-title, .step::before,
+.ccard b, .score, .voice .q, .np-date, .pd-date, .num {
+  font-variant-numeric: lining-nums;
+  font-feature-settings: "lnum" 1, "onum" 0;
+}
